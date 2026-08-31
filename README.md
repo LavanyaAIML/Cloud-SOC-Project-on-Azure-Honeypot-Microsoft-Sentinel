@@ -32,6 +32,4 @@ SecurityEvent
 Unsolicited RDP/logon attempts observed from 9+ countries across
 4 continents within a short exposure window — mapped live in Sentinel.
  
-## Credits
-Built following the Azure Sentinel honeypot lab pattern by Josh Madakor.
-Reference video: youtu.be/g5JL2RIbThM
+
