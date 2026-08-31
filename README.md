@@ -1,4 +1,4 @@
-# Clod-SOC-Project-on-Azure-Honeypot-Microsoft-Sentinel
+# Cloud-SOC-Project-on-Azure-Honeypot-Microsoft-Sentinel
 
 A cloud-native honeypot built on Microsoft Azure and monitored with
 Microsoft Sentinel, capturing and geo-mapping real brute-force attacks
